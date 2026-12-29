@@ -1,0 +1,21 @@
+.state-message {
+  max-width: 560px;
+  padding: 1.5rem 1.75rem;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: 0.4rem;
+  justify-items: start;
+}
+.state-message__title {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.state-message__desc {
+  font-size: 0.95rem;
+}
+.state-message--error {
+  border-style: solid;
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}

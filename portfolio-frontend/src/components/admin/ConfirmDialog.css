@@ -1,0 +1,31 @@
+.confirm-dialog {
+  text-align: left;
+}
+
+.confirm-dialog__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  background: var(--danger-soft);
+  color: var(--danger);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-sm);
+}
+
+.confirm-dialog__message {
+  font-size: 0.92rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-md);
+}
+
+.confirm-dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+}
+
+.confirm-dialog__actions .admin-btn--ghost {
+  width: auto;
+}

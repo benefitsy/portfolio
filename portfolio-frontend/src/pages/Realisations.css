@@ -1,0 +1,48 @@
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.toolbar {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.toolbar__search {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  max-width: 460px;
+  padding: 0.7rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  transition: border-color var(--duration-fast);
+}
+.toolbar__search:focus-within {
+  border-color: var(--accent);
+}
+.toolbar__search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.97rem;
+}
+.toolbar__search input::placeholder {
+  color: var(--text-muted);
+}
+.toolbar__count {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.project-list {
+  border-bottom: 1px solid var(--border);
+}

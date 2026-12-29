@@ -1,0 +1,21 @@
+.loader {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding-block: 2.5rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+.loader__ring {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: loader-spin 0.75s linear infinite;
+}
+@keyframes loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

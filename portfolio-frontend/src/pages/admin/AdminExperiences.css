@@ -1,0 +1,61 @@
+.exp-admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.exp-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.exp-row__main {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.exp-row__period {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-green);
+}
+
+.exp-row__role {
+  font-size: 1.1rem;
+  margin: 0.3rem 0 0.1rem;
+}
+
+.exp-row__company {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.exp-row__desc {
+  font-size: 0.88rem;
+  margin-bottom: 0.5rem;
+}
+
+.exp-row__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.exp-row__tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-blue);
+  background: var(--accent-blue-soft);
+  border: 1px solid var(--accent-soft);
+  border-radius: 6px;
+  padding: 0.2rem 0.55rem;
+}
+
+.exp-row__actions {
+  display: flex;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}

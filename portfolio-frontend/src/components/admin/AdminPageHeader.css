@@ -1,0 +1,24 @@
+.admin-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+.admin-page-header__title {
+  font-size: 1.6rem;
+  margin-bottom: 0.3rem;
+}
+
+.admin-page-header__desc {
+  font-size: 0.92rem;
+  max-width: 520px;
+}
+
+.admin-page-header__actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}

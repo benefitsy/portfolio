@@ -1,0 +1,20 @@
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.admin-layout__content {
+  flex-grow: 1;
+  min-width: 0;
+  padding: var(--space-lg);
+}
+
+@media (max-width: 920px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+  .admin-layout__content {
+    padding: var(--space-md);
+  }
+}

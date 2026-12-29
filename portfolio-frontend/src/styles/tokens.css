@@ -1,0 +1,119 @@
+/* ═══════════════════════════════════════════════════════════
+   Design tokens — palette « rizière » : papier, encre vert-noir,
+   vert profond en accent, latérite en touche unique.
+   Les noms --accent-blue / --accent-green sont conservés
+   pour l'espace admin (ils pointent désormais vers la palette de marque).
+   ═══════════════════════════════════════════════════════════ */
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #f5f6f4;
+  --bg-elevated: #eceeea;
+  --surface: #ffffff;
+  --surface-hover: #f0f2ee;
+  --border: #d5dad4;
+  --border-soft: #e4e8e2;
+
+  /* Texte */
+  --text-primary: #0f1d1c;
+  --text-secondary: #46544f;
+  --text-muted: #66736f;
+
+  /* Marque */
+  --accent: #17624a;
+  --accent-hover: #0f4c39;
+  --accent-soft: rgba(23, 98, 74, 0.1);
+  --accent-2: #b8432f; /* latérite : une seule touche dans tout le site */
+  --on-accent: #ffffff;
+
+  /* Alias historiques (admin) */
+  --accent-blue: var(--accent);
+  --accent-blue-soft: var(--accent-soft);
+  --accent-green: #1f8a63;
+  --accent-green-soft: rgba(31, 138, 99, 0.12);
+  --accent-amber: #a8741a;
+
+  --danger: #c23b3b;
+  --danger-soft: rgba(194, 59, 59, 0.1);
+  --on-danger: #ffffff;
+
+  --overlay: rgba(15, 29, 28, 0.55);
+  --nav-bg: rgba(245, 246, 244, 0.85);
+
+  /* Typographie */
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', 'IBM Plex Sans', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Espacement */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+
+  /* Géométrie */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --container-width: 1120px;
+  --nav-height: 68px;
+
+  /* Ombres : rares et discrètes */
+  --shadow-sm: 0 1px 2px rgba(15, 29, 28, 0.06);
+  --shadow-md: 0 14px 34px -16px rgba(15, 29, 28, 0.28);
+  --shadow-glow-blue: 0 0 0 3px var(--accent-soft);
+  --shadow-glow-green: 0 0 0 3px var(--accent-green-soft);
+
+  /* Mouvement */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 0.18s;
+  --duration-base: 0.32s;
+  --duration-slow: 0.6s;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0e1a19;
+  --bg-elevated: #0a1413;
+  --surface: #142624;
+  --surface-hover: #1a302d;
+  --border: #27413d;
+  --border-soft: #1d3330;
+
+  --text-primary: #eaf1ee;
+  --text-secondary: #a9bab5;
+  --text-muted: #7f938d;
+
+  --accent: #5fcfa0;
+  --accent-hover: #86dfb8;
+  --accent-soft: rgba(95, 207, 160, 0.14);
+  --accent-2: #e58468;
+  --on-accent: #08201a;
+
+  --accent-green: #4cc48f;
+  --accent-green-soft: rgba(76, 196, 143, 0.14);
+  --accent-amber: #e0a94f;
+
+  --danger: #f08585;
+  --danger-soft: rgba(240, 133, 133, 0.14);
+  --on-danger: #2a0b0b;
+
+  --overlay: rgba(2, 8, 7, 0.72);
+  --nav-bg: rgba(14, 26, 25, 0.85);
+  --shadow-md: 0 14px 34px -16px rgba(0, 0, 0, 0.7);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

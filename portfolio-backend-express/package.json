@@ -1,0 +1,30 @@
+{
+  "name": "portfolio-backend",
+  "version": "2.0.0",
+  "description": "API REST du portfolio de RANDRIANTINA Benefitsy Andréo (Node.js, Express, PostgreSQL)",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "db:migrate": "node src/db/migrate.js",
+    "db:seed": "node src/db/seed.js",
+    "test": "node --test test/unit/validate.test.js test/unit/utils.test.js",
+    "test:integration": "RUN_INTEGRATION=1 node --test test/integration/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.0",
+    "pg": "^8.13.0"
+  }
+}
